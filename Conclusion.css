@@ -1,0 +1,115 @@
+h1
+{
+font-size:40px;
+font-family:"Times New Roman";
+color:black;
+text-decoration:underline;
+}
+
+
+
+body
+{
+background-color:#230459;
+}
+
+a
+{
+color:black;
+font-family:"Times New Roman";
+}
+
+
+
+.Menu {
+background-color:white;
+display: block;
+width: fit-content;  
+margin:0 auto;      
+font-size:30px;
+}
+.Menu li
+{
+padding-top:15px;
+padding-bottom:15px;
+padding-left:15px;
+padding-right:15px;
+}
+
+.Menu li:hover 
+{
+background-color:#17171C;
+transition:0.3s;
+}
+.Menu li:hover a
+{
+color:#FFF
+}
+
+.Menu a
+{
+text-decoration:none;
+}
+
+.Menu ul {
+list-style: none;
+display: flex;
+padding:0;
+margin:0;
+}
+
+
+.header
+{
+background-color:white;
+display: block;
+width: fit-content;
+margin-left: auto;
+margin-right: auto;
+}
+.Webpage
+{
+display:flex;
+align-items:flex-start
+}
+.text
+{
+background:white;
+padding-left:10px;
+padding-right:10px;
+padding-top:10px;
+padding-bottom:10px;
+margin-top: 30px;
+width:600px;
+font-size:25px;
+margin-left:40px;
+margin-right:40px;
+}
+.bib
+{
+background:white;
+font-size:12px;
+padding-left:10px;
+padding-right:10px;
+padding-top:10px;
+padding-bottom:10px;
+margin-top: 30px;
+width:700px;
+}
+.Concl
+{
+text-decoration:underline;
+}
+.Ph img
+{
+width:600px;
+height:250px;
+margin-left:40px;
+margin-top:30px
+}
+.Video
+{
+width:700px;
+height:auto;
+margin-top:20px
+}

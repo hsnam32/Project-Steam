@@ -1,0 +1,102 @@
+h1
+{
+font-size:40px;
+font-family:"Times New Roman";
+color:black;
+text-decoration:underline;
+}
+
+
+
+body
+{
+background-color:#230459;
+}
+
+a
+{
+color:black;
+font-family:"Times New Roman";
+}
+
+
+
+.Menu {
+background-color:white;
+display: block;
+width: fit-content;  
+margin:0 auto;      
+font-size:30px;
+}
+.Menu li
+{
+padding-top:15px;
+padding-bottom:15px;
+padding-left:15px;
+padding-right:15px;
+}
+
+.Menu li:hover 
+{
+background-color:#17171C;
+transition:0.3s;
+}
+.Menu li:hover a
+{
+color:#FFF
+}
+
+.Menu a
+{
+text-decoration:none;
+}
+
+.Menu ul {
+list-style: none;
+display: flex;
+padding:0;
+margin:0;
+}
+
+
+.header
+{
+background-color:white;
+display: block;
+width: fit-content;
+margin-left: auto;
+margin-right: auto;
+}
+.Method
+{
+background:white;
+width:700px;
+height:auto;
+font-size:30px;
+margin-left:60px;
+margin-top:30px;
+padding-left:20px
+}
+.Webpage
+{
+display:flex;
+align-items:flex-start;
+}
+.Ph2 img
+{
+height:460px;
+width:370px;
+margin-left:60px;
+margin-top:30px
+}
+.Launcher img
+{
+height:170px;
+width:370px;
+margin-left:60px;
+margin-top:30px
+}
+.Met
+{
+text-decoration:underline
+}
